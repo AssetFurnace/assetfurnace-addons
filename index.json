@@ -33,7 +33,7 @@
     "id": "game-ready",
     "name": "Game-ready",
     "repo": "https://github.com/Ahnyth/assetfurnace-game-ready.git",
-    "commit": "680c9990466af0321d070b83f2f338b7e0899f2a",
+    "commit": "003106161a48df11884ff17fdb6acf865792a314",
     "author": {
       "name": "Ahnyth",
       "url": "https://github.com/Ahnyth"
@@ -52,7 +52,7 @@
     },
     "run_check": {
       "status": "not_run",
-      "date": "2026-11-19",
+      "date": "2026-12-16",
       "reason": "the tool figure needs a file as input, which we cannot give it"
     }
   },
