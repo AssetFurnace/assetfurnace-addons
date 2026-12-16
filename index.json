@@ -87,7 +87,7 @@
     "id": "pedestal",
     "name": "Pedestal",
     "repo": "https://github.com/AssetFurnace/pedestal-addon.git",
-    "commit": "538f53b16ed2d8131a58a312014326708d9e87ab",
+    "commit": "f692781c09e3091d3f75d628332d17cc1a4c7ff8",
     "author": {
       "name": "Nikhil Shahane",
       "url": "https://github.com/Bingeljell"
@@ -106,7 +106,7 @@
     },
     "run_check": {
       "status": "passed",
-      "date": "2026-11-18"
+      "date": "2026-12-16"
     }
   },
   {
